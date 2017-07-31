@@ -1,6 +1,9 @@
 * [Install](#install)
 * [Set up](#set-up)
 * [Site, blog, pages, data, static](#site-blog-pages-data-static)
+* [Add Blog posts](#add-blog-posts)
+* [Build](#build)
+* [Deploy](#deploy)
 
 # Install
 
@@ -79,7 +82,7 @@ site
 └── index.md
 ```
 
-# Add Page
+# Add Blog posts
 Already you know, pages are under `site` directory, and blog posts are under `site/_blog`.
 There is no big differences between pages and blog posts, even both are treated as type `page` internally.
 Nested directories, file names are also handled by `url-handler` as your `permalink` configuration.
@@ -109,7 +112,29 @@ Hello [Vuetalisk](https://github.com/qgp9/Vuetalisk),
 This is my first blog post with you.
 
 ```
+# Build Site
+## Dev mode
+Simply use Vuetalisk command
+```
+npx vuetalisk dev -n
+```
+Then Vuetalisk will compile your site, also compile Nuxt library and launch server on `http://127.0.0.1:3000`
 
+## Production build
+Again use Vuetalisk command
+```
+npx vuetalisk build -a
+```
+
+Then full static API and site will be published to `dist` directory.
+
+# Depoly
+You can deploy a dist directory to github page, netlify, surge, firebase or any other hosting service
+For example,
+```
+npm i -g surge
+surge dist
+```
 
 
 
