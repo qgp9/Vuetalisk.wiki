@@ -1,3 +1,7 @@
+* [Install](#install)
+* [Set Up](#set-up)
+
+
 # Install
 
 We have [vuetalist-nuxt starter temlpate](https://github.com/qgp9/vuetalisk-nuxt)! Let's go with this.
