@@ -79,5 +79,38 @@ site
 └── index.md
 ```
 
+# Add Page
+Already you know, pages are under `site` directory, and blog posts are under `site/_blog`.
+There is no big differences between pages and blog posts, even both are treated as type `page` internally.
+Nested directories, file names are also handled by `url-handler` as your `permalink` configuration.
+
+## file name
+As defaults, Vuetalisk support 3 types of filename formats.
+* (year)-(month)-(day)-(slug).(ext)
+  * ex) 2017-02-12-my-blog-post.md
+* (order).(slug).(ext)
+  * ex) 01.guide-getting-started.md
+* (slug).(ext)
+  * ex) index.md style.css
+
+All information will be populated and later `url-handler` decide an actual URL based on those information and a front-matter. front-matter has priority.
+
+Let's make an blog post named `2017-08-01-hello-vuetalisk.md` under `site/_blog`
+
+## Front-matter
+Like Jekyll/Hexo, Vuetalisk use a front-matter with `YAML` and `TOML`.
+```markdown
+---
+title: Hello Vuetalisk
+description: A first blog post with Vuetalisk
+---
+
+Hello [Vuetalisk](https://github.com/qgp9/Vuetalisk),
+This is my first blog post with you.
+
+```
+
+
+
 
 
