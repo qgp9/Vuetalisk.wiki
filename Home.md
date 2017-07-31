@@ -1,4 +1,4 @@
 Welcome to the Vuetalisk wiki!
 
 
-[Configuration](Guide/Configuration)
+[[Configuration|example/Configuration]]
