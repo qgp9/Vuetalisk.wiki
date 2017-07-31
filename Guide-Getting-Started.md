@@ -133,7 +133,7 @@ npx vuetalisk build -a
 
 Then full static API and site will be published to `dist` directory.
 
-# Depoly
+# Deploy
 You can deploy a dist directory to github page, netlify, surge, firebase or any other hosting service
 For example,
 ```
