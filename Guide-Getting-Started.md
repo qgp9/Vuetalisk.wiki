@@ -1,6 +1,6 @@
 * [Install](#install)
-* [Set Up](#set-up)
-
+* [Set up](#set-up)
+* [Site, blog, pages, data, static](#site-blog-pages-data-static)
 
 # Install
 
