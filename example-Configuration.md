@@ -1,5 +1,5 @@
 A basic default `_config.yml` with `qgp9/vuetalisk-nuxt` template is
-```
+```yaml
 strategy: nuxt
 collections:
   blog:
