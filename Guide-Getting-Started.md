@@ -42,10 +42,10 @@ An actual config after merging is [something like this](https://gist.github.com/
 
 If you are familar with Jekyll or Hexo, configurations in the link may be quite straightforward.
 
-## site, blog, pages, data, static
+# site, blog, pages, data, static
 As default configurations, all pages, blog posts and files are located under `site` directory
 
-### Directory structure and Collections
+## Directory structure and Collections
 For Vuetalisk, every pages, posts, files belongs to their collection.
 
 With *current* configuration, you have 4 collections, pages, data, static, blog.
