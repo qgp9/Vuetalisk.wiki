@@ -1,1 +1,2 @@
-[[Getting Started|guide-getting-started]]
+# Guide
+* [[Getting Started|guide-getting-started]]
