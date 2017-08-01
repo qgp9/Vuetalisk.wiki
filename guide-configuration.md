@@ -1,3 +1,5 @@
+# Guide / Configuration
+
 * [Default configuration](#default-configuration)
 * [Site Options](#site-options)
 * [Collection](#collection)
