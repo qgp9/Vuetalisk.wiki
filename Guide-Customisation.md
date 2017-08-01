@@ -51,13 +51,17 @@ They just read `source_dir` by collections and write static API and static files
 But `buildPage` is really do build Vue/Nuxt libraries, render Htmls and put them into `target_dir`
 Currently only `nuxt-generator` is available but `vue-spa-history-generator` and `vue-spa-hash-generator` are also coming.
 
+## Example
 ```js
-const Vuetalisk = require('../')
+// Vuetalisk Class
+const Vuetalisk = require('vuetalisk')
 
-const _config = require('../config-loader').find()
+// Instead of config-loader, you can use just a filename or object which contains options 
+const _config = require('vuetalisk/config-loader').find()
 
 /**
  * Configuration function
+ * @return {Vuetalisk}
  */
 const config = () =>
   (new Vuetalisk)
@@ -65,7 +69,8 @@ const config = () =>
     .configure(_config)
 
 /**
- * Init function. `config()` should be invoked in the begining
+ * Init function. `config()` should be invoked in the beginning
+ * @return {Vuetalisk}
  */
 const init = () => 
   config()
@@ -73,6 +78,8 @@ const init = () =>
 
 /**
  * Build API. scan collections, process items/lists, Write API, remove deleted files
+ * `init()` should be invoked in the beginning
+ * @return {Vuetalisk}
  */
 const buildApi = () =>
   init()
@@ -88,10 +95,16 @@ const buildApi = () =>
 
 /**
  * Build Vue/Nuxt, Pages.
+ * `init()` should be invoked in the beginning
+ * @return {Vuetalisk}
  */
 const buildPage = () =>
   init()
     .use('nuxt-generator')
 
+/**
+ * export
+ * config, init, buildApi, buildPage are mandatory
+ */ 
 module.exports = {config, init, buildApi, buildPage, _config}
 ```
