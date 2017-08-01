@@ -112,7 +112,6 @@ module.exports = {config, init, buildApi, buildPage, _config}
 ### TIP
 If you use a config object inside `vuetalisk.config.js`, you don't need an additional `_config.yml` file.
 ```js
-```js
 // Vuetalisk Class
 const Vuetalisk = require('vuetalisk')
 
