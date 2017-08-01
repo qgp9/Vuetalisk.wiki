@@ -2,6 +2,8 @@
 * [Site Options](#site-options)
 * [Collection](#collection)
 * [Build](#build)
+* [Custom options](#custom-options)
+* [Site.json Config.js](#sitejson-configjs)
 
 ## default configuration 
 https://github.com/qgp9/Vuetalisk/blob/master/src/config-default.js
