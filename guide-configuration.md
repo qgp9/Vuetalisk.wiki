@@ -4,6 +4,7 @@
 * [Build](#build)
 * [Custom options](#custom-options)
 * [Site.json Config.js](#sitejson-configjs)
+* [Safety Filtering](#safety-filtering)
 
 ## default configuration 
 https://github.com/qgp9/Vuetalisk/blob/master/src/config-default.js
@@ -46,4 +47,29 @@ These information is for that.
 
 ## Custom options
 
+You can add any other nested options like `github` or `comment` beyond listed options for Vue. 
+All options are filtered by safety rules and written into several files.
+Check next section.
+
 ## `.site.json`, `.config.js`
+
+Vuetalisk configurations are written into 3 files
+
+| file        | location           | descriptions  |
+| ------------- |:-------------:| :-----|
+| .config.js    | (project_root)/.config.js | This include all options after merging, normalizing without any safety filtering. This file can be used in build time |
+| .site.json    | (project_root)/.site.json | Same as `.config.js` but after safety filtering. This can be directly imported to Vue library for initial site information. Also Vuetalisk use this to trigger to build vue/nuxt library in dev mode |
+| site.json | (source_dir)/(api_point)/site.json | Same contents with `.site.json`. This can be used as API |
+
+## Safety filtering
+For `.site.json` and `site.json`, Vuetalisk removes several options in security reason
+
+Options which has one of names listed in any depth will be removed by `api-writer` plugin
+* source_dir
+* target_dir
+* extensions
+* excludes
+* internal
+* path
+* secrets
+* build
