@@ -1,3 +1,8 @@
+* [Default configuration](#default-configuration)
+* [Site Options](#site-options)
+* [Collection](#collection)
+* [Build](#build)
+
 ## default configuration 
 https://github.com/qgp9/Vuetalisk/blob/master/src/config-default.js
 
@@ -36,3 +41,7 @@ Some Development options. This options is written into `site.json` while a devel
 
 While dev or build, Vuetalisk use separated server from vue/nuxt to serve API and static files.
 These information is for that.
+
+## Custom options
+
+## `.site.json`, `.config.js`
