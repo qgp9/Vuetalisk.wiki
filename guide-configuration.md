@@ -29,6 +29,7 @@ Every site options can be replaced in each collection, even though their usage i
 
 ## Build
 Some Development options. This options is written into `site.json` while a development mode but not written in a production build 
+
 | option        | defaults           | descriptions  |
 | ------------- |:-------------:| :-----|
 | protocol host port | http, 127.0.0.1, 3001 | |
