@@ -16,28 +16,22 @@ https://github.com/qgp9/Vuetalisk/blob/master/src/config-default.js
 ## Collection
 For Vuetalisk, every files belongs to certain collection. In other words, every things are collections.
 
+Every site options can be replaced in each collection, even though their usage is up to plugins.
+`permalink`, `extensions`, `excludes` are surely used with a collection's first.
+
 | option    | descriptions |
 | --------- | ------------ |
 | type      | Only 3 types are possible; page, data, file
 | path      | entry directory uncer `source_dir` |
 | list      | URL of default colletion. If you don't set this or set as false, List will not be generated |
+| permalink extension excludes | replace site variable |
+| sort, pagination, archive | TODO | 
 
+## Build
+Some Development options. This options is written into `site.json` while a development mode but not written in a production build 
+| option        | defaults           | descriptions  |
+| ------------- |:-------------:| :-----|
+| protocol host port | http, 127.0.0.1, 3001 | |
 
-
-```yaml
-source_dir: site
-target_dir: dist
-api_point: api  
-basename:        /        
-permalink:       /:year/:month/:day/:slug
-extensions:      
-  .md:       true
-  .markdown: true
-  .json:     true
-  .html:     true
-excludes:        
-  .git:       true  
-  .gitignore: true
-taxonomy:           
-
-```
+While dev or build, Vuetalisk use separated server from vue/nuxt to serve API and static files.
+These information is for that.
